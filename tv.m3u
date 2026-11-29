@@ -21,7 +21,10 @@ https://cablered.iptvperu.tv:1936/cablered/adultswing_new/playlist.m3u8
 #EXTINF:-1 tvg-name="Adult Swim 1080p" tvg-logo="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA2klEQVR4AWIYagDAxRyCQAiDUQD+OyxdRxDsZVhmtQerHazGpWXb4rpw0bTeZmdpPSytmVbeiXdwbOk93gevEWJoy6kTvWieZgCYEg8A+mka8ZjvfH2BMaLlSNh+6Dpi0uxGMhLbvuuBuP8jJ5mRkBd2IkZ4Ggr0cJPHu0eSS7gqnKau97Ac2Y58rJBMAmDpBHKsMSBM7kZaQwYqRDZ040vNJC+MokS4LcKOSEoltCU6IEScdOLK2Ra3HfFNz7NaqVday+YzaCAggg8BoMGHN+BxR5k1MMqGGAAApi2xNuYlyeQAAAAASUVORK5CYII=" group-title="Z",Adult Swim 1080p
 http://138.121.15.230:9002/ADULT-SWIM/index.m3u8
 
-#EXTINF:-1 tvg-name="Investigation Discovery"
+#EXTINF:-1 tvg-name="Investigation Discovery" tvg-logo="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAA1VBMVEX////5xa/0f0vzfVPyeFTyc1TyalHzgnP+9fXyamHxWlPwWVXwVlXxXVzyeHj1oaH73d34uKHwVgDwVhzvTSLuPBbxY1LvQjjsGhntIh7tIyHqEhDsCAPuYGDwUw3vUCPvRiPtJiTqIyT4x8f3sqLuMh3vPjzvSg7uOCPzgoLyc3PtMzP95+ftPA75v7/pIzHmCiT3t8LqITrnEC/ymqP2q6H+7+/qIT7tIwDnIkDypbH4vLXvQin1lpjnIUX3xdDxUU34tLTlAEbxjqTqR27tXnzvZXh3kO9OAAAA+klEQVR4AWIYWoCRiZmFlY0dUN08JDAQBAEUrWVstMae2Dbuf6RUd5w5Qf72FSCVzmSzOVW+UCzdsVyp1mr1BqSahKoYpYQLraRQN2qmQma9sm3KHURXN0zTQ/QVUkIIQ7RtUUIMamboZR5ItagQt6hElpdofqCQx9o+k8rb4HbM8AO7gHW5bfd6/cEdafYL29KGozFMOmECp61+bzgbIs6TWJKLi9kSVus5J+QbNwxtu9jhjdIk8veQalFEfpi220ULj263xxSoUlNIaVRwwlqtls37cvF4go+mTjFuCcEpfpxtj2f4LVU6RHtORsPRJZXAx4nxdQB/1w3mbiyl+hZdfAAAAABJRU5ErkJggg==" group-title="Z",Investigation Discovery
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
+
+
+
 
 
